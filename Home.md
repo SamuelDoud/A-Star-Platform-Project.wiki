@@ -1,12 +1,32 @@
 #Welcome to the Zen Garden Project wiki!
 
 ###Overview:
-We propose to create a program that is able to generate the best possible Japanese zen gardens with a given set of objects. The gardens will be evaluated on a variety of criteria, including symmetry, simplicity, placement of various types and sizes of rocks, water, and plants. We want to then use A* algorithm to find the best possible combination(s). However, instead of looking for the lowest cost, we want to set a score as the threshold, so that any garden generated that exceeds the threshold will be considered a success. We would also like to test a few sets of parameters, modify and repeat the process and compare the differences.
+We propose to create a program that is able to generate the best possible Japanese zen gardens with a given set of objects as parameters. The gardens will be evaluated on a variety of criteria, including symmetry, simplicity, placement of various types and sizes of rocks, water, and plants. We want to then use A* algorithm to find the best possible combination(s). However, instead of looking for the lowest cost, we will be looking for the garden with the highest score possible. Since we might generate multiple gardens with similar final score, we will set a score as the threshold. Any garden generated that exceeds the threshold will be considered a success. We would also like to test a few different sets of parameters, modify and repeat the process and compare the differences.
 
 ###Process:
+***Start***: Three team members serve different roles in the project: Implementer, Coordinator and Documentor. The coordinator first communicated with other group members and set up our first meeting. We agreed that we would start researching about the background knowledge of Japanese Zen Gardens. 
+
+***First Meeting***: During the meeting, we discussed the concepts of the topic in depth, determined our goal for the project and finished the outline of our project proposal. 
+
+Here is the link: <https://docs.google.com/document/d/1vuEtn2J5ero1eiwPmFu94v5g7EAgVv_Y0D2PFuIlvZ8/edit>.
+
+We all acknowledged the fact that the descriptions and goals in the proposal were subjected to change depending on our progress and the potential obstacles we might encounter. With our implementer, we also discussed the details of the construction of the interface. Before our second meeting, we extended our research and had a much more specific understanding of the realistic design techniques for Japanese Zen Gardens.
+
+Here is the link of the organized document for our research (sources included): https://docs.google.com/document/d/1FjRMz9OGoEkUJz1Oz2Qpxo_Fn25OMAYrvIXSn_e8eVo/edit#
+
+***Second Meeting***: Regarding our design techniques of the Japanese Zen Garden, we relied heavily on the book "Japanese Garden Design" by Marc P. Keane, who is a landscape architect and writer based in Kyoto, also the first person in Japan to receiving a working visa as a landscape architect.
 
 ###Design and Technical Details:
 
 ###Limitations:
+During our research about Japanese Zen Gardens and the implementations our program, we found many limitations of the mechanical process of "designing" a garden.
+
+>Garden design, as is true of all the other Japanese arts, is not taught directly; instead, skills are “acquired” over the course of time spent working as an apprentice to a master, primarily by example rather than oral instruction (Keane 115).
+
+The above concept of learning is influenced by Zen Buddhism which emphasizes learning by actions instead of words. Working as an apprentice and following a master is a significant part of the process of becoming a Zen Garden designer. Even if a machine is able to successfully generate gardens that follow all the rules, it will never be considered a master lacking the important learning experience.
+
+>Keep close to heart the works of past masters and giving due respect to the opinions of the client, imbue the garden with your own taste.
+
+Creativity is the biggest component of a design. A computer program is capable of generating patterns through analyzing countless examples. However, inspirations might not be logical. These inspirations define each artist's distinctive style.
 
 ###Potential Exploration in the Future:
