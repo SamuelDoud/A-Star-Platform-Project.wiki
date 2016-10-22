@@ -16,6 +16,15 @@ Here is the link of the organized document for our research (sources included): 
 
 ***Second Meeting***: Regarding our design techniques of the Japanese Zen Garden, we relied heavily on the book "Japanese Garden Design" by Marc P. Keane, who is a landscape architect and writer based in Kyoto, also the first person in Japan to receiving a working visa as a landscape architect.
 
+Based on our research, we then created a google sheet and added six rules about Zen garden design that we thought would be possible to implement with a computer. However, when we started writing pseudo code for the implementation, we ran into certain problems with some of the rules. We eventually decided to use symmetry and triads as the two standards of a garden. (We will explain this in more depth in the Design and Technical Details portion.)
+
+Here is the link to the Zen Garden Scoring google sheet:
+https://docs.google.com/spreadsheets/d/1i53arJrbuGwnGFAQtT7DP6LjUYzMb1DeJWwvUZdKGKA/edit#gid=0
+
+The implementer started working on the interface. Soon we have base elements for the garden: gravel and rocks working in the interface.
+
+***Third Meeting***: We 
+
 ###Design and Technical Details:
 
 ###Limitations:
