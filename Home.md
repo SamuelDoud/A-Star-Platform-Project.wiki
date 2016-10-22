@@ -23,9 +23,15 @@ https://docs.google.com/spreadsheets/d/1i53arJrbuGwnGFAQtT7DP6LjUYzMb1DeJWwvUZdK
 
 The implementer started working on the interface. Soon we have base elements for the garden: gravel and rocks working in the interface.
 
-***Third Meeting***: We started working on the algorithm that would assign a score for each garden regarding their state of symmetry and the triads. Considering applying A* to the project, we decided using path finding to generate streams on the gravel which is an important element of zen gardens. Regarding generating 
+***Third Meeting***: We started working on the algorithm that would assign a score for each garden regarding their state of symmetry and the triads. Considering applying A* to the project, we decided using path finding to generate streams on the gravel which is an important element of zen gardens. In order to determine the best positions of the rocks, the implementer suggested that we use a more customized genetic algorithm to run the program for a large number of times and select the top few gardens from the pool.
+
+***Google Hangout***: Because of location and weather constrains, we used google hangout as a media of communication in multiple occasions outside of the three meetings listed above, where we would talk about potential algorithms and sharing our screens to show other group members how everything works.
+
+***Final Meeting***: Presentation Day is coming soon, we set up our google slides during the meeting and discussed details about the content of the presentation. We also assigned roles for different roles to present different portions. We planned to meet again briefly for a final run through before the presentation day.
 
 ###Design and Technical Details:
+
+We have a few different types of classes. The "Resident" class defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks.
 
 ###Limitations:
 During our research about Japanese Zen Gardens and the implementations our program, we found many limitations of the mechanical process of "designing" a garden.
