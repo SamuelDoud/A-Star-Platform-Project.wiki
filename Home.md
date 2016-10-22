@@ -27,11 +27,13 @@ The implementer started working on the interface. Soon we have base elements for
 
 ***Google Hangout***: Because of location and weather constrains, we used google hangout as a media of communication in multiple occasions outside of the three meetings listed above, where we would talk about potential algorithms and sharing our screens to show other group members how everything works.
 
-***Final Meeting***: Presentation Day is coming soon, we set up our google slides during the meeting and discussed details about the content of the presentation. We also assigned roles for different roles to present different portions. We planned to meet again briefly for a final run through before the presentation day.
+***Final Meeting***: Presentation Day is coming soon, we set up our google slides during the meeting and discussed details about the content of the presentation. We also assigned different roles to present different portions of the project. We planned to meet again briefly for a final run through before the presentation day.
 
 ###Design and Technical Details:
+We have a few different types of classes. The "Resident" class defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks. The "Garden" class is the main class where we construct the garden by adding and removing residents from the garden. We also have a evaluation class named "GardenEvaluator" where we store all of our tests and also generate a score for each garden that the program produces.
 
-We have a few different types of classes. The "Resident" class defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks.
+
+We started with having three rocks in the garden and 
 
 ###Limitations:
 During our research about Japanese Zen Gardens and the implementations our program, we found many limitations of the mechanical process of "designing" a garden.
