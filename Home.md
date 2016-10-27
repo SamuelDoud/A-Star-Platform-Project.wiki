@@ -1,7 +1,7 @@
 #Welcome to the Zen Garden Project wiki!
 
 ###Overview:
-We propose to create a program that is able to generate the best possible Japanese zen gardens with a given set of objects as parameters. The gardens will be evaluated on a variety of criteria, including symmetry, simplicity, placement of various types and sizes of rocks, water, and plants. We want to then use A* algorithm to find the best possible combination(s). However, instead of looking for the lowest cost, we will be looking for the garden with the highest score possible. Since we might generate multiple gardens with similar final score, we will set a score as the threshold. Any garden generated that exceeds the threshold will be considered a success. We would also like to test a few different sets of parameters, modify and repeat the process and compare the differences.
+We created a program that was able to generate the best possible Japanese Zen Gardens with a given set of objects as parameters. The gardens were evaluated on their symmetry, balance and positions of the rocks. We input the initial coordinates of the rocks and a genetic algorithm produced multiple generations of zen gardens from which we picked the best ones. We then used A* algorithm to add streams into the gravel.
 
 ###Process:
 ***Start***: Three team members serve different roles in the project: Implementer, Coordinator and Documentor. The coordinator first communicated with other group members and set up our first meeting. We agreed that we would start researching about the background knowledge of Japanese Zen Gardens. 
@@ -53,6 +53,8 @@ The above concept of learning is influenced by Zen Buddhism which emphasizes lea
 >Keep close to heart the works of past masters and giving due respect to the opinions of the client, imbue the garden with your own taste.
 
 Creativity is the biggest component of a design. A computer program is capable of generating patterns through analyzing countless examples. However, artistic inspirations are rarely logical. These inspirations define each artist's distinctive styles, and computers would probably never develop their own styles.
+
+In Japanese Garden design, maintenance is a significant part of the art. The program will be lacking the maintenance section of the entire process of design.
 
 ###Potential Exploration in the Future:
 ***2D into 3D:***
