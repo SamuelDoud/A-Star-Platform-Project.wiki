@@ -30,10 +30,10 @@ The implementer started working on the interface. Soon we have base elements for
 ***Final Meeting***: Presentation Day is coming soon, we set up our google slides during the meeting and discussed details about the content of the presentation. We also assigned different roles to present different portions of the project. We planned to meet again briefly for a final run through before the presentation day.
 
 ###Design and Technical Details:
-Classes (Objects):
-Resident: defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks. 
-Atom: defines each node in the grid garden.
-Neighborhood: partitions the garden into larger squares that contain atoms.
+* Classes (Objects):
+* Resident: defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks. 
+* Atom: defines each node in the grid garden.
+* Neighborhood: partitions the garden into larger squares that contain atoms.
 GardenEvaluator: establishing the utility function which provides a score for each garden that we generate.
 
 We started by establishing three rocks in the garden and having gravel cover everywhere else that is not covered by the rocks. We planned to use a genetic algorithm to regenerate gardens and compare them to find the best one. We needed a systematic way of evaluating the gardens.
