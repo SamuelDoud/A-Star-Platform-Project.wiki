@@ -52,7 +52,7 @@ The above concept of learning is influenced by Zen Buddhism which emphasizes lea
 
 >Keep close to heart the works of past masters and giving due respect to the opinions of the client, imbue the garden with your own taste.
 
-Creativity is the biggest component of a design. A computer program is capable of generating patterns through analyzing countless examples. However, inspirations might not be logical. These inspirations define each artist's distinctive style.
+Creativity is the biggest component of a design. A computer program is capable of generating patterns through analyzing countless examples. However, artistic inspirations are rarely logical. These inspirations define each artist's distinctive styles, and computers would probably never develop their own styles.
 
 ###Potential Exploration in the Future:
 ***2D into 3D:***
