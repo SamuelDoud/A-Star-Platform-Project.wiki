@@ -55,3 +55,9 @@ The above concept of learning is influenced by Zen Buddhism which emphasizes lea
 Creativity is the biggest component of a design. A computer program is capable of generating patterns through analyzing countless examples. However, inspirations might not be logical. These inspirations define each artist's distinctive style.
 
 ###Potential Exploration in the Future:
+***2D into 3D:***
+We now have the approximate floor plans of the gardens, which is actually far from visualizing a real garden.
+***Rectangles into random shapes:***
+The rocks that designers use for Japanese Zen Gardens are rocks from the nature and they all have different shapes. Our objects right now are only in rectangular shapes which are not ideal. 3D and creating random shapes for the rocks would give us a much more realistic visualization of the gardens.
+***Expanding the parameter space:***
+Currently, we only have rocks and gravels in the garden, which is normally not the case. There might be moss, stream, ponds, fences etc. and they all have different characteristics that need to be calculated. Expanding the parameter space requires the main function to be generic. We might need to re
