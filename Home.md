@@ -40,6 +40,14 @@ We started by establishing three rocks in the garden and having gravel cover eve
 
 Evaluation Process:
 
+This program evaluates gardens on the following factors:
+1. Asymmetry: Any half of the Garden should not be similar to the other half of the garden. This is determined by taking each element in one half and comparinf it to the elements of the other half within +- X of the reflected point. The number of matches is divided by X^2. The average score of all points is returned.
+2. Balance: The number of rocks in any half is not dominant over the other half.
+3. Linearity: No three rocks form a line (nearly). This is determined by creating a triangle out of a combination of three        rocks, the smallest angle is used to determine if the three rocks form a line. The average of all combinations of three    rocks is used.
+4. Location: The center location of a rock is used. For example, if a rock is near an edge, it's score is dinged. The average of all rocks is returned.
+
+All of these scores are then averaged to give a score of a given garden.
+The genetic algorithm which generates the final garden relies on this fitness function.
 
 
 
