@@ -50,6 +50,8 @@ This program evaluates gardens on the following factors:
 
 4. Location: The center location of a rock is used. For example, if a rock is near an edge, it's score is dinged. The average of all rocks is returned.
 
+5. Distance: Assign a score to the Garden based on the distance of the rocks from each other. This function will take all combinations of two rocks, calculate the distance between the two rocks and divide by their maximum possible distance. Then the average of all the quotients is the score. 
+
 All of these scores are then averaged to give a score of a given garden.
 The genetic algorithm which generates the final garden relies on this fitness function.
 
