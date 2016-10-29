@@ -34,9 +34,10 @@ Classes (Objects):
 * Resident: defines the structure of all the resident (content) in the garden, for example, the "Gravel" class and "Rock" class are both subclasses of the "Resident" class since a garden contains gravel and rocks. 
 * Atom: defines each node in the grid garden.
 * Neighborhood: partitions the garden into larger squares that contain atoms.
-GardenEvaluator: establishing the utility function which provides a score for each garden that we generate.
+* Garden: where we add and remove residents from the garden. (main)
+* GardenEvaluator: establishing the utility function which provides a score for each garden that we generate.
 
-We started by establishing three rocks in the garden and having gravel cover everywhere else that is not covered by the rocks. We planned to use a genetic algorithm to regenerate gardens and compare them to find the best one. We needed a systematic way of evaluating the gardens.
+We started by establishing three rocks in the garden and having gravel cover everywhere else that is not covered by the rocks. We planned to use a genetic algorithm to regenerate gardens and compare them to find the best ones. We needed a systematic way of evaluating the gardens.
 
 Evaluation Process:
 
@@ -55,7 +56,7 @@ This program evaluates gardens on the following factors:
 All of these scores are then averaged to give a score of a given garden.
 The genetic algorithm which generates the final garden relies on this fitness function.
 
-
+We then used A* to generate streams around the rocks.
 
 ###Limitations:
 During our research about Japanese Zen Gardens and the implementations our program, we found many limitations of the mechanical process of "designing" a garden.
