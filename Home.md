@@ -42,7 +42,7 @@ Evaluation Process:
 
 This program evaluates gardens on the following factors:
 
-1. Asymmetry: Any half of the Garden should not be similar to the other half of the garden. This is determined by taking each element in one half and comparing it to the elements of the other half within $$\pm X$$ of the reflected point. The number of matches is divided by $$X^2$$. The average score of all points is returned.
+1. Asymmetry: Any half of the Garden should not be similar to the other half of the garden. This is determined by taking each element in one half and comparing it to the elements of the other half within +-X of the reflected point. The number of matches is divided by X^2. The average score of all points is returned.
 
 2. Balance: The number of rocks in any half is not dominant over the other half.
 
